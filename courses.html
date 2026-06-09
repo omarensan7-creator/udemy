@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Courses | Udemy</title>
+    <link rel="stylesheet" href="style_modern.css">
+    <style>
+        .courses-header {
+            background: linear-gradient(135deg, #1e1b4b, #311042);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+            margin-bottom: 40px;
+        }
+        .courses-header h1 { font-size: 2.5rem; margin-bottom: 10px; }
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            padding: 0 5%;
+        }
+        .course-card {
+            background: white;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+            border: 1px solid #f1f5f9;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .course-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0,0,0,0.1);
+        }
+        .course-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            background-color: #cbd5e1;
+        }
+        .course-content { padding: 20px; }
+        .course-content h3 { font-size: 1.25rem; margin-bottom: 10px; color: #0f172a; }
+        .course-content p { color: #64748b; font-size: 0.9rem; margin-bottom: 15px; line-height: 1.5; }
+        .course-btn {
+            display: inline-block; width: 100%; text-align: center; background-color: var(--primary);
+            color: white; padding: 10px; border-radius: 8px; text-decoration: none; font-weight: 600;
+            transition: background 0.2s;
+        }
+        .course-btn:hover { background-color: var(--primary-hover); }
+    </style>
+</head>
+<body>
+    <div class="bar">
+        <a class="left2" href="main.html"><span>U</span>demy</a>
+        <input type="search" placeholder="Search courses..." class="mid">
+        <a href="main.html">Home</a>
+    </div>
+
+    <div class="courses-header">
+        <h1>Explore Elite Courses</h1>
+        <p>Advance your career with world-class education systems</p>
+    </div>
+
+    <div class="grid-container">
+        <!-- Course 1 -->
+        <div class="course-card">
+            <div style="height:180px; background: linear-gradient(135deg, #a855f7, #6366f1); display:flex; align-items:center; justify-content:center; color:white; font-weight:bold; font-size:1.5rem;">Web Development</div>
+            <div class="course-content">
+                <h3>Full-Stack Web Development</h3>
+                <p>Price: 100$<br>Date: 3 Feb 2026<br>Time: 11:00 PM</p>
+                <a href="#" class="course-btn">Book Course</a>
+            </div>
+        </div>
+        <!-- Course 2 -->
+        <div class="course-card">
+            <div style="height:180px; background: linear-gradient(135deg, #3b82f6, #1d4ed8); display:flex; align-items:center; justify-content:center; color:white; font-weight:bold; font-size:1.5rem;">Data Science</div>
+            <div class="course-content">
+                <h3>Data Science & AI Masterclass</h3>
+                <p>Price: 120$<br>Date: 5 Feb 2026<br>Time: 08:00 PM</p>
+                <a href="#" class="course-btn">Book Course</a>
+            </div>
+        </div>
+        <!-- Course 3 -->
+        <div class="course-card">
+            <div style="height:180px; background: linear-gradient(135deg, #10b981, #047857); display:flex; align-items:center; justify-content:center; color:white; font-weight:bold; font-size:1.5rem;">JavaScript</div>
+            <div class="course-content">
+                <h3>Modern JavaScript From Novice to Ninja</h3>
+                <p>Price: 90$<br>Date: 6 Feb 2026<br>Time: 06:00 PM</p>
+                <a href="#" class="course-btn">Book Course</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

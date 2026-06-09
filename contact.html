@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Udemy</title>
+    <link rel="stylesheet" href="style_modern.css">
+    <style>
+        .contact-box {
+            max-width: 600px;
+            margin: 40px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px -5px rgba(0,0,0,0.05);
+        }
+        .contact-box h2 { font-size: 2rem; margin-bottom: 10px; color: #0f172a; }
+        .contact-box label { display: block; margin-top: 15px; margin-bottom: 5px; font-weight: 600; color: #334155; }
+        .contact-box input, .contact-box select, .contact-box textarea {
+            width: 100%; padding: 12px; border: 1px solid #cbd5e1; border-radius: 8px; outline: none;
+        }
+        .contact-box input:focus, .contact-box select:focus { border-color: var(--primary); }
+        .btn-submit {
+            background-color: var(--primary); color: white; border: none; padding: 14px; width: 100%;
+            border-radius: 8px; font-weight: 600; cursor: pointer; margin-top: 25px; transition: background 0.2s;
+        }
+        .btn-submit:hover { background-color: var(--primary-hover); }
+    </style>
+</head>
+<body>
+    <div class="bar">
+        <a class="left2" href="main.html"><span>U</span>demy</a>
+        <a href="main.html">Back to Home</a>
+    </div>
+
+    <div class="contact-box">
+        <h2>Contact Us</h2>
+        <p style="color: #64748b; margin-bottom: 20px;">For inquiries, suggestions, or complaints, feel free to fill out this form.</p>
+        
+        <form action="#" onsubmit="alert('Thank you for reaching out!'); return false;">
+            <label for="subject">Subject*</label>
+            <select id="subject">
+                <option value="Tsupport">Technical Support</option>
+                <option value="Suggestion">Suggestion</option>
+                <option value="Complaint">Complaint</option>
+            </select>
+
+            <label for="name">Name*</label>
+            <input type="text" id="name" placeholder="Enter your full name" required>
+
+            <label for="email">Email Address*</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+
+            <label for="message">Message*</label>
+            <textarea id="message" rows="5" placeholder="Write your message here..." style="width:100%; border-radius:8px; border:1px solid #cbd5e1; padding:12px; outline:none;"></textarea>
+
+            <button type="submit" class="btn-submit">Send Message</button>
+        </form>
+    </div>
+</body>
+</html>
